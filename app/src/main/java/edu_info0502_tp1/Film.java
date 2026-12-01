@@ -1,4 +1,4 @@
-package Mediatheque.app.src.main.java.edu_info0502_tp1;
+package edu_info0502_tp1;
 
 public class Film extends Media {
     private String realisateur;

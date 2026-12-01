@@ -1,4 +1,4 @@
-package Mediatheque.app.src.main.java.edu_info0502_tp1;
+package edu_info0502_tp1;
 
 /**
  * Media
@@ -9,12 +9,11 @@ public class Media {
     private int rate;
     private static String name;
 
-            public Media(String title, StringBuffer code, int rate) {
+    public Media(String title, StringBuffer code, int rate) {
         this.title = title;
         this.code = code;
         this.rate = rate;
     }
-
 
     public Media() {
         title = "media";
@@ -27,7 +26,6 @@ public class Media {
         this.code = m.code;
         this.rate = m.rate;
     }
-
 
     public String getTitle() {
         return title;

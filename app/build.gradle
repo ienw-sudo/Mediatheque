@@ -33,11 +33,9 @@ java {
 }
 
 application {
-    // Define the main class for the application.
-    mainClass = 'project.App'
+    mainClass = project.hasProperty('mainClass') ? project.getProperty('mainClass') : 'edu_info0502_tp3.ServeurBlackJack'
 }
 
-tasks.named('test') {
-    // Use JUnit Platform for unit tests.
-    useJUnitPlatform()
+tasks.named('run') {
+    standardInput = System.in
 }
